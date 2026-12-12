@@ -7,11 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0] - 2026-12-12
+
+### What's New
+- Pixel Wrapped recap and shareable cards
+- Kinetic, Classic, and Expressive player layouts
+- Redesigned Home, Explore & Listening Stats
+- Added Podcasts home, search & playback
+- Added private Telegram channel & group sync
+- Updated Frost UI & frosted player controls
+- Overhauled Lyrics & Song Share Cards
+- Settings search and Home customization
+- Smoother crossfade and an in-app equalizer
+- Performance Mode and smoother animations
+- Discord Rich Presence and voice assistant support
+- New lyrics providers, online lyrics order & fallback
+- Grouped Library albums & edition switching
+- Fixed YouTube Music search & video filtering
+- Faster lossless, Monochrome, and YouTube streams
+- Queue history archiving, restoration & auto-skip
+- Fixed Library shuffle, large queues & artwork flashes
+- Supporters section and in-app announcements
+- General bug fixes and stability improvements
+
 ## [1.8.11] - 2026-10-31
 
 ### ✨ What's New
 - **Custom Proxy Support:** Full HTTP & SOCKS5 proxy with authentication and connection testing in Settings.
 - **Edge-to-Edge Lyrics Blur:** Seamless Gaussian blur covering the full screen and transparent status bar.
+- **Licenses & Attribution:** Complete open-source licenses, attribution viewer, and third-party notices.
 
 ### ⚡ Fixes & Improvements
 - **Instant Resume:** Refreshes expired audio links after pauses to eliminate playback stalls.
