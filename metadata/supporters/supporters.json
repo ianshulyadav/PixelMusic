@@ -1,0 +1,27 @@
+// PixelMusic supporters list
+// Shown in the app: About screen (scrolling thank-you line) and Licenses & attribution > Supporters.
+// Edit this file on GitHub and installed apps update within a few hours. No new release needed.
+//
+// HOW TO ADD SOMEONE: copy this line into the list below and change the values.
+//
+//   { "name": "Alex", "amount": 500, "currency": "INR", "message": "Love the app" },
+//
+//   name      required  the name exactly as it should appear
+//   amount    required  just the number: 500, 8, 12.5 (no symbol)
+//   currency  optional  INR, USD, EUR, GBP, CAD, AUD or JPY. Leave it out for INR.
+//   message   optional  a short note from the supporter
+//
+// Order does not matter: the app sorts automatically, biggest support on top
+// (different currencies are compared at approximate exchange rates).
+// Put a comma between entries. Only add people who agreed to be listed.
+
+{
+  "supporters": [ { "name": "Harsimran Singh", "amount": 13, "currency": "USD", "message": "Thank You! For supporting project" },
+    { "name": "VK Pavan", "amount": 50, "currency": "INR", "message": "" },
+     { "name": "Anis Mondal", "amount": 200, "currency": "INR", "message": "" },
+     { "name": "VCj289", "amount": 500, "currency": "INR", "message": "" },
+    { "name": "Arkaprova Biswas", "amount": 10, "currency": "INR", "message": "" },
+    { "name": "Francisco Vazquez Rodriguez", "amount": 12, "currency": "USD", "message": "" },
+    { "name": "Bhuvnedh R", "amount": 60, "currency": "INR", "message": "" },
+  ]
+}
