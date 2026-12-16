@@ -26,5 +26,6 @@
     { "name": "Rijas Rasheed", "amount": 250, "currency": "INR", "message": "" },
     { "name": "Manish Kumar Baghel", "amount": 99, "currency": "INR", "message": "" },
     { "name": "Abhay Suman", "amount": 99, "currency": "INR", "message": "" },
+{ "name": "Perry Rubino", "amount": 25, "currency": "USD", "message": "Thank you for contributing to project" },
   ]
 }
