@@ -275,7 +275,7 @@
     <string name="settings_yt_link_intercept_title">YouTubeリンクを開く</string>
     <string name="settings_yt_link_intercept_desc">music.youtube.comのリンクをPixelMusicで自動的に開く</string>
     <string name="settings_open_system_settings">システム設定を開く</string>
-    <string name="settings_pure_yt_music_title">純粋なYouTube Music</string>
+    <string name="settings_pure_yt_music_title">YouTube Musicの楽曲のみ</string>
     <string name="settings_pure_yt_music_desc">音楽以外の動画コンテンツを除外し、楽曲のみを表示</string>
     <string name="settings_recommendations_section">おすすめとYouTubeコンテンツ</string>
     <string name="settings_content_customization_section">コンテンツのカスタマイズ</string>
@@ -396,7 +396,7 @@
     <string name="about_share_app_desc">PixelMusicを友達に紹介</string>
     <string name="about_privacy_policy_title">プライバシーポリシー</string>
     <string name="about_privacy_policy_desc">プライバシーへの取り組みを確認</string>
-    <string name="about_i_understand">理解しました</string>
+    <string name="about_i_understand">了解</string>
     <string name="artist_singular">アーティスト</string>
     <string name="cd_back">戻る</string>
     <string name="cd_search">検索</string>
