@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="sharing_playlists_message">
+        <item quantity="other">%d件のプレイリストを共有中</item>
+    </plurals>
+    <plurals name="exported_playlists_message">
+        <item quantity="other">%1$d件のプレイリストを%2$sにエクスポートしました</item>
+    </plurals>
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="other">%d曲をキューに追加しました</item>
+    </plurals>
+    <plurals name="n_songs_will_play_next">
+        <item quantity="other">%d曲を次に再生します</item>
+    </plurals>
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="other">%d曲をお気に入りに追加しました</item>
+    </plurals>
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="other">%d曲をお気に入りから削除しました</item>
+    </plurals>
+    <plurals name="n_files_deleted">
+        <item quantity="other">%d件のファイルを削除しました</item>
+    </plurals>
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="other">%d曲を削除しますか？</item>
+    </plurals>
+    <plurals name="sleep_timer_play_count_times">
+        <item quantity="other">%d回</item>
+    </plurals>
+</resources>

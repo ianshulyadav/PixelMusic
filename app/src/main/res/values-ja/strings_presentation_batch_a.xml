@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Web login security notes (QQ / NetEase) -->
+    <string name="auth_web_login_security_note_qq">セキュリティに関する注意: パスワードはQQ MusicのWebページ上でのみ入力されます。PixelMusicはライブラリを同期するためにセッションCookieを保存します。</string>
+    <string name="auth_web_login_security_note_netease">セキュリティに関する注意: パスワードはNetEaseのWebページ上でのみ入力されます。PixelMusicはライブラリを同期するためにセッションCookie（MUSIC_U）を保存します。</string>
+    <string name="auth_error_read_qq_cookies_failed">QQ MusicのCookieの読み取りに失敗しました: %1$s</string>
+    <string name="auth_error_read_netease_cookies_failed">NetEaseのCookieの読み取りに失敗しました: %1$s</string>
+
+    <!-- Google Drive folder setup -->
+    <string name="auth_gdrive_setting_up">Googleドライブを設定中…</string>
+    <string name="auth_gdrive_connect_title">Googleドライブに接続</string>
+    <string name="auth_gdrive_connect_subtitle">Googleドライブから音楽ファイルを直接ストリーミング再生</string>
+    <string name="auth_gdrive_sign_in_with_google">Googleでサインイン</string>
+    <string name="auth_gdrive_select_music_folder_title">音楽フォルダを選択</string>
+    <string name="auth_gdrive_select_music_folder_subtitle">音楽ソースとして使用するフォルダを選択または作成してください</string>
+    <string name="auth_gdrive_create_pixelmusic_music_title">「PixelMusic Music」を作成</string>
+    <string name="auth_gdrive_create_folder_here_hint">ここに音楽用の新しいフォルダを作成</string>
+    <string name="auth_gdrive_no_folders_here">フォルダがありません</string>
+    <string name="auth_gdrive_use_this_folder">使用</string>
+    <string name="auth_gdrive_cd_open_folder">フォルダを開く</string>
+</resources>

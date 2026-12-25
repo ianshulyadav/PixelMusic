@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LibraryScreen -->
+    <string name="presentation_batch_d_library_title">ライブラリ</string>
+    <string name="presentation_batch_d_watch_transfer_cd">ウォッチ転送</string>
+    <string name="presentation_batch_d_open_settings_cd">設定</string>
+    <string name="presentation_batch_d_edit_library_tabs_cd">編集</string>
+    <string name="presentation_batch_d_reorder_tabs_cd">タブを並び替え</string>
+    <string name="presentation_batch_d_sort_by">並び替え</string>
+    <string name="presentation_batch_d_view_section_cloud">クラウド</string>
+    <string name="presentation_batch_d_view_section_view">表示</string>
+    <string name="presentation_batch_d_telegram_cloud_channels">Telegramクラウドチャンネル</string>
+    <string name="presentation_batch_d_playlist_view">プレイリストの表示</string>
+    <string name="presentation_batch_d_view_grid">グリッド</string>
+    <string name="presentation_batch_d_view_list">リスト</string>
+    <string name="presentation_batch_d_storage_internal">内部ストレージ</string>
+    <string name="presentation_batch_d_storage_sd_card">SDカード</string>
+    <string name="presentation_batch_d_sd_card_unavailable">現在SDカードを利用できません</string>
+    <string name="presentation_batch_d_topics_display">トピック表示</string>
+    <string name="presentation_batch_d_topic_mode_channels">チャンネル</string>
+    <string name="presentation_batch_d_topic_mode_topics">トピック</string>
+    <string name="presentation_batch_d_topic_mode_both">両方</string>
+    <string name="presentation_batch_d_cloud_sources_heading">クラウド</string>
+    <string name="presentation_batch_d_cloud_only">クラウドのみ</string>
+    <string name="presentation_batch_d_generating_ai_metadata">AIでメタデータを生成中…</string>
+    <string name="presentation_batch_d_max_albums_selection">アルバムは最大%1$d枚まで選択できます</string>
+    <string name="presentation_batch_d_folder_name_fallback">フォルダ</string>
+    <string name="presentation_batch_d_expand_tab_menu_cd">メニューを展開</string>
+    <string name="presentation_batch_d_library_tabs_sheet_title">ライブラリタブ</string>
+    <string name="presentation_batch_d_library_tabs_sheet_subtitle">タブを切り替えたり、順序を並び替えたりできます</string>
+    <string name="presentation_batch_d_reorder_tabs_label">タブを並び替え</string>
+    <string name="presentation_batch_d_cd_folder">フォルダ</string>
+
+    <!-- LibraryScreen — watch transfer dialog -->
+    <string name="presentation_batch_d_watch_sending_title">ウォッチに送信中</string>
+    <string name="presentation_batch_d_watch_starting_transfer">転送を開始中…</string>
+    <string name="presentation_batch_d_watch_status_transferring">転送中</string>
+    <string name="presentation_batch_d_watch_status_completed">完了</string>
+    <string name="presentation_batch_d_watch_status_failed">失敗</string>
+    <string name="presentation_batch_d_watch_status_cancelled">キャンセル済み</string>
+    <string name="presentation_batch_d_watch_status_preparing">準備中</string>
+    <string name="presentation_batch_d_watch_preparing_transfer">転送を準備中…</string>
+    <string name="presentation_batch_d_watch_cancel_transfer">転送をキャンセル</string>
+
+    <!-- LibraryScreen — merge playlists -->
+    <string name="presentation_batch_d_merge_playlists_title">プレイリストを統合</string>
+    <string name="presentation_batch_d_merge_playlists_prompt">統合後のプレイリスト名を入力してください</string>
+    <string name="presentation_batch_d_merge_playlists_placeholder">統合プレイリスト</string>
+    <string name="presentation_batch_d_merge_playlists_body">選択した%1$d件のプレイリストを1つに統合します</string>
+
+    <!-- MashupScreen -->
+    <string name="presentation_batch_d_mashup_title">DJスペース</string>
+    <string name="presentation_batch_d_loading">読み込み中…</string>
+    <string name="presentation_batch_d_mashup_deck_n">デッキ%1$d</string>
+    <string name="presentation_batch_d_mashup_load_song_cd">曲を読み込む</string>
+    <string name="presentation_batch_d_mashup_no_song_loaded">曲が読み込まれていません</string>
+    <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
+    <string name="presentation_batch_d_mashup_stem_separation_unavailable">ステム分離はまだ利用できません</string>
+    <string name="presentation_batch_d_mashup_volume">音量</string>
+    <string name="presentation_batch_d_mashup_speed">速度</string>
+    <string name="presentation_batch_d_mashup_crossfader">クロスフェーダー</string>
+    <string name="presentation_batch_d_mashup_deck_1">デッキ1</string>
+    <string name="presentation_batch_d_mashup_deck_2">デッキ2</string>
+    <string name="presentation_batch_d_mashup_select_song_title">曲を選択</string>
+
+    <!-- EqualizerScreen -->
+    <string name="presentation_batch_d_eq_change_view_mode_cd">表示モードを変更</string>
+    <string name="presentation_batch_d_eq_disable_cd">イコライザーをオフにする</string>
+    <string name="presentation_batch_d_eq_enable_cd">イコライザーをオンにする</string>
+    <string name="presentation_batch_d_eq_edit_tab_title">編集</string>
+    <string name="presentation_batch_d_eq_edit_presets_cd">プリセットを編集</string>
+    <string name="presentation_batch_d_eq_custom_preset_cd">カスタムプリセット</string>
+    <string name="presentation_batch_d_eq_presets_cd">プリセット</string>
+    <string name="presentation_batch_d_action_update">更新</string>
+    <string name="presentation_batch_d_eq_bass_boost">低音ブースト</string>
+    <string name="presentation_batch_d_eq_virtualizer">バーチャライザー</string>
+    <string name="presentation_batch_d_eq_loudness">ラウドネス</string>
+    <string name="presentation_batch_d_eq_effect_not_supported">非対応</string>
+    <string name="presentation_batch_d_eq_effect_not_supported_device">このデバイスでは非対応</string>
+    <string name="presentation_batch_d_eq_volume">音量</string>
+    <string name="presentation_batch_d_eq_frequency_response">周波数特性</string>
+    <string name="presentation_batch_d_eq_unit_hz">Hz</string>
+    <string name="presentation_batch_d_eq_band_bass">低音</string>
+    <string name="presentation_batch_d_eq_band_low_mids">低中音</string>
+    <string name="presentation_batch_d_eq_band_high_mids">高中音</string>
+    <string name="presentation_batch_d_eq_band_treble">高音</string>
+    <string name="presentation_batch_d_eq_band_bass_low">重低音</string>
+    <string name="presentation_batch_d_eq_band_mid_high">中高音</string>
+    <string name="presentation_batch_d_eq_page_n">ページ%1$d</string>
+    <string name="presentation_batch_d_eq_reset_duration_cd">時間をリセット</string>
+
+    <!-- EditTransitionScreen -->
+    <string name="presentation_batch_d_transition_snackbar_using_global">共通のデフォルト設定を使用中</string>
+    <string name="presentation_batch_d_transition_snackbar_saved">変更を保存しました</string>
+    <string name="presentation_batch_d_transition_title_playlist_rules">プレイリストのルール</string>
+    <string name="presentation_batch_d_transition_title_global">共通トランジション</string>
+    <string name="presentation_batch_d_transition_save_cd">保存</string>
+    <string name="presentation_batch_d_transition_intro_playlist">このプレイリスト専用のデフォルト動作を設定します</string>
+    <string name="presentation_batch_d_transition_intro_global">個別設定がないすべての再生ソースに適用されます</string>
+    <string name="presentation_batch_d_transition_active_status">現在のステータス</string>
+    <string name="presentation_batch_d_transition_status_global_default">共通デフォルト</string>
+    <string name="presentation_batch_d_transition_status_following_global">共通設定に準拠</string>
+    <string name="presentation_batch_d_transition_status_custom_override">個別設定</string>
+    <string name="presentation_batch_d_transition_status_playlist_default">プレイリストのデフォルト</string>
+    <string name="presentation_batch_d_transition_custom_override_title">個別設定</string>
+    <string name="presentation_batch_d_transition_custom_override_body">このプレイリスト専用のルールを設定します</string>
+    <string name="presentation_batch_d_transition_style_title">トランジションスタイル</string>
+    <string name="presentation_batch_d_transition_style_subtitle">曲のつなぎ方</string>
+    <string name="presentation_batch_d_transition_mode_crossfade">クロスフェード</string>
+    <string name="presentation_batch_d_transition_mode_none">なし</string>
+    <string name="presentation_batch_d_transition_duration_title">トランジション時間</string>
+    <string name="presentation_batch_d_transition_duration_subtitle_format">%1$d秒オーバーラップ</string>
+    <string name="presentation_batch_d_transition_reset_cd">リセット</string>
+    <string name="presentation_batch_d_transition_visualizer_current">再生中の曲</string>
+    <string name="presentation_batch_d_transition_visualizer_next">次の曲</string>
+    <string name="presentation_batch_d_transition_overlap_explanation_format">曲同士が%1$d秒間重なります</string>
+    <string name="presentation_batch_d_transition_curves_title">音量カーブ</string>
+    <string name="presentation_batch_d_transition_curves_subtitle">音量変化のカーブを微調整</string>
+    <string name="presentation_batch_d_transition_fade_out">フェードアウト</string>
+    <string name="presentation_batch_d_transition_fade_in">フェードイン</string>
+
+    <!-- ArtistDetailScreen -->
+    <string name="presentation_batch_d_cd_play_title">%1$sを再生</string>
+    <string name="presentation_batch_d_cd_collapse_title">%1$sを折りたたむ</string>
+    <string name="presentation_batch_d_cd_expand_title">%1$sを展開</string>
+    <string name="presentation_batch_d_edit_artist_image_cd">アーティスト画像を編集</string>
+    <string name="presentation_batch_d_change_photo">写真を変更</string>
+    <string name="presentation_batch_d_reset_to_default">デフォルトに戻す</string>
+    <string name="presentation_batch_d_cd_shuffle_play_artist">アーティストをシャッフル再生</string>
+    <string name="presentation_batch_d_cd_artist">アーティスト</string>
+</resources>

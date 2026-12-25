@@ -1,0 +1,597 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="presentation_batch_g_stats_range_today">今日</string>
+    <string name="presentation_batch_g_stats_range_week_to_date">今週</string>
+    <string name="presentation_batch_g_stats_range_month_to_date">今月</string>
+    <string name="presentation_batch_g_stats_range_year_to_date">今年</string>
+    <string name="presentation_batch_g_stats_range_all_time">全期間</string>
+    <string name="presentation_batch_g_stats_title">再生統計</string>
+    <string name="presentation_batch_g_stats_cd_refresh">再生統計を更新</string>
+    <string name="presentation_batch_g_stats_hero_listening">再生時間</string>
+    <string name="presentation_batch_g_stats_hero_plays">再生回数</string>
+    <string name="presentation_batch_g_stats_em_dash">—</string>
+    <string name="presentation_batch_g_stats_section_listening_habits">リスニング習慣</string>
+    <string name="presentation_batch_g_stats_empty_no_habits_title">データはまだありません</string>
+    <string name="presentation_batch_g_stats_empty_no_habits_subtitle">再生履歴がたまると、リスニング習慣がここに表示されます</string>
+    <string name="presentation_batch_g_stats_habit_total_sessions">合計セッション数</string>
+    <string name="presentation_batch_g_stats_habit_avg_session">平均セッション</string>
+    <string name="presentation_batch_g_stats_habit_longest_session">最長セッション</string>
+    <string name="presentation_batch_g_stats_habit_sessions_per_day">セッション/日</string>
+    <string name="presentation_batch_g_stats_habit_most_active_day">最も聴いた曜日</string>
+    <string name="presentation_batch_g_stats_habit_no_playback_yet">再生履歴なし</string>
+    <string name="presentation_batch_g_stats_habit_peak_timeline_slot">ピーク時間帯</string>
+    <string name="presentation_batch_g_stats_timeline_metric_listening_time">再生時間</string>
+    <string name="presentation_batch_g_stats_timeline_metric_listening_time_desc">選択した期間の合計再生時間</string>
+    <string name="presentation_batch_g_stats_timeline_metric_play_count">再生回数</string>
+    <string name="presentation_batch_g_stats_timeline_metric_play_count_desc">区間ごとに完了したセッション数</string>
+    <string name="presentation_batch_g_stats_timeline_metric_avg_session">平均セッション</string>
+    <string name="presentation_batch_g_stats_timeline_metric_avg_session_desc">各区間の平均再生時間</string>
+    <string name="presentation_batch_g_stats_n_plays">%1$d回再生</string>
+    <string name="presentation_batch_g_stats_section_listening_timeline">再生タイムライン</string>
+    <string name="presentation_batch_g_stats_empty_no_timeline_title">再生データがまだありません</string>
+    <string name="presentation_batch_g_stats_empty_no_timeline_subtitle">曲を再生するとタイムラインが作成されます</string>
+    <string name="presentation_batch_g_stats_rhythm_daily">1日のリズム</string>
+    <string name="presentation_batch_g_stats_rhythm_weekly">週ごとのリズム</string>
+    <string name="presentation_batch_g_stats_rhythm_monthly">月ごとのリズム</string>
+    <string name="presentation_batch_g_stats_rhythm_year">年間まとめ</string>
+    <string name="presentation_batch_g_stats_rhythm_all_time">全期間の推移</string>
+    <string name="presentation_batch_g_stats_grouped_4h">4時間ごとに集計</string>
+    <string name="presentation_batch_g_stats_grouped_dow">曜日ごとに集計</string>
+    <string name="presentation_batch_g_stats_grouped_week_of_month">月の週ごとに集計</string>
+    <string name="presentation_batch_g_stats_grouped_by_month">月ごとに集計</string>
+    <string name="presentation_batch_g_stats_grouped_by_year">年ごとに集計</string>
+    <string name="presentation_batch_g_stats_peak_segment">ピーク区間</string>
+    <string name="presentation_batch_g_stats_timeline_support_day">4時間ごとの区分で1日のリスニングリズムを表示</string>
+    <string name="presentation_batch_g_stats_timeline_support_week">日別グラフで週ごとの傾向を比較</string>
+    <string name="presentation_batch_g_stats_timeline_support_month">週別グラフで今月の推移を確認</string>
+    <string name="presentation_batch_g_stats_timeline_support_year">月別グラフで年間を通じた傾向を表示</string>
+    <string name="presentation_batch_g_stats_timeline_support_all">年別グラフでこれまでの全履歴を一覧表示</string>
+    <string name="presentation_batch_g_stats_section_top_categories">トップカテゴリー</string>
+    <string name="presentation_batch_g_stats_top_categories_subtitle">ジャンル、アーティスト、アルバム、曲ごとの再生傾向を比較</string>
+    <string name="presentation_batch_g_stats_plays_artists">%1$d回再生・%2$d組のアーティスト</string>
+    <string name="presentation_batch_g_stats_plays_tracks">%1$d回再生・%2$d曲</string>
+    <string name="presentation_batch_g_stats_dim_genre">ジャンル</string>
+    <string name="presentation_batch_g_stats_dim_artist">アーティスト</string>
+    <string name="presentation_batch_g_stats_dim_album">アルバム</string>
+    <string name="presentation_batch_g_stats_dim_song">曲</string>
+    <string name="presentation_batch_g_stats_card_listening_by_genre">ジャンル別の再生</string>
+    <string name="presentation_batch_g_stats_card_listening_by_artist">アーティスト別の再生</string>
+    <string name="presentation_batch_g_stats_card_listening_by_album">アルバム別の再生</string>
+    <string name="presentation_batch_g_stats_card_listening_by_song">曲別の再生</string>
+    <string name="presentation_batch_g_stats_empty_no_category_title">カテゴリーデータがまだありません</string>
+    <string name="presentation_batch_g_stats_empty_no_category_subtitle">曲を再生するとハイライトが表示されます</string>
+    <string name="presentation_batch_g_stats_section_top_artists">トップアーティスト</string>
+    <string name="presentation_batch_g_stats_empty_no_artists_title">トップアーティストはありません</string>
+    <string name="presentation_batch_g_stats_empty_no_artists_subtitle">再生を続けると、よく聴くアーティストがここに表示されます</string>
+    <string name="presentation_batch_g_stats_ranked_artist">%1$d. %2$s</string>
+    <string name="presentation_batch_g_stats_section_top_albums">トップアルバム</string>
+    <string name="presentation_batch_g_stats_empty_no_albums_title">トップアルバムはありません</string>
+    <string name="presentation_batch_g_stats_empty_no_albums_subtitle">繰り返し聴いているアルバムがここに表示されます</string>
+    <string name="presentation_batch_g_stats_ranked_album">%1$d. %2$s</string>
+    <string name="presentation_batch_g_stats_tracks_in_range_title">この期間の曲</string>
+    <string name="presentation_batch_g_stats_tracks_in_range_subtitle">選択した期間で最も再生された曲</string>
+    <string name="presentation_batch_g_stats_empty_no_tracks_title">トップ曲はありません</string>
+    <string name="presentation_batch_g_stats_empty_no_tracks_subtitle">お気に入りの曲を再生するとここに表示されます</string>
+    <string name="presentation_batch_g_stats_collapse_tracks">折りたたむ</string>
+    <string name="presentation_batch_g_stats_show_all_tracks">すべての曲を表示</string>
+    <string name="presentation_batch_g_stats_track_concentration_title">曲の集中度</string>
+    <string name="presentation_batch_g_stats_track_concentration_subtitle">上位の曲に再生時間がどのくらい集中しているかを表示</string>
+    <string name="presentation_batch_g_stats_empty_no_concentration_title">集中度データがまだありません</string>
+    <string name="presentation_batch_g_stats_empty_no_concentration_subtitle">さらに曲を再生すると、再生の偏りを確認できます</string>
+    <string name="presentation_batch_g_stats_slice_top_1">1位</string>
+    <string name="presentation_batch_g_stats_slice_top_2_3">2〜3位</string>
+    <string name="presentation_batch_g_stats_slice_others">その他</string>
+    <string name="presentation_batch_g_stats_percent">%1$d%%</string>
+    <string name="presentation_batch_g_stats_listening_concentration_title">再生の集中度</string>
+    <string name="presentation_batch_g_stats_top_three_share_line">上位3曲が再生時間の%1$d%%を占めています</string>
+    <string name="presentation_batch_g_stats_avg_plays_per_track">平均再生回数/曲</string>
+    <string name="presentation_batch_g_stats_unique_tracks">再生した曲数</string>
+    <string name="presentation_batch_g_stats_top_three_share_label">上位3曲の割合</string>
+    <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
+    <string name="presentation_batch_g_device_info_title">デバイス情報</string>
+    <string name="presentation_batch_g_device_supported_codecs_title">対応オーディオコーデック</string>
+    <string name="presentation_batch_g_device_section_audio_output">オーディオ出力</string>
+    <string name="presentation_batch_g_device_section_exoplayer">ExoPlayerエンジン</string>
+    <string name="presentation_batch_g_device_label_sample_rate">サンプリングレート</string>
+    <string name="presentation_batch_g_device_label_frames_per_buffer">バッファあたりのフレーム数</string>
+    <string name="presentation_batch_g_device_label_low_latency">低遅延対応</string>
+    <string name="presentation_batch_g_device_label_pro_audio">Pro Audio対応</string>
+    <string name="presentation_batch_g_device_label_version">バージョン</string>
+    <string name="presentation_batch_g_device_label_active_renderers">アクティブなレンダラー</string>
+    <string name="presentation_batch_g_device_label_decoder_counters">デコーダーカウンター</string>
+    <string name="presentation_batch_g_device_value_hz">%1$dHz</string>
+    <string name="presentation_batch_g_yes">はい</string>
+    <string name="presentation_batch_g_no">いいえ</string>
+    <string name="presentation_batch_g_device_cd_hw_accelerated">ハードウェアアクセラレーション</string>
+    <string name="presentation_batch_g_device_key_manufacturer">メーカー</string>
+    <string name="presentation_batch_g_device_key_model">モデル</string>
+    <string name="presentation_batch_g_device_key_brand">ブランド</string>
+    <string name="presentation_batch_g_device_key_device">デバイス</string>
+    <string name="presentation_batch_g_device_key_android_version">Androidバージョン</string>
+    <string name="presentation_batch_g_device_key_sdk_version">SDKバージョン</string>
+    <string name="presentation_batch_g_device_key_hardware">ハードウェア</string>
+    <string name="device_capabilities_unknown_device">このデバイス</string>
+    <string name="device_capabilities_unknown_short">--</string>
+    <string name="device_capabilities_ready_title">再生の準備完了</string>
+    <string name="device_capabilities_review_title">再生設定の確認が必要</string>
+    <string name="device_capabilities_metric_formats">フォーマット</string>
+    <string name="device_capabilities_metric_hw_decoders">HWデコーダー</string>
+    <string name="device_capabilities_metric_local_music">ローカル曲</string>
+    <string name="device_capabilities_storage_title">ローカル音楽ストレージ</string>
+    <string name="device_capabilities_storage_music_size">音楽の容量</string>
+    <string name="device_capabilities_storage_music_count">%1$d曲（ローカル）</string>
+    <string name="device_capabilities_storage_available">空き容量</string>
+    <string name="device_capabilities_storage_total">合計%1$s</string>
+    <string name="device_capabilities_storage_music_footprint">音楽の占有率</string>
+    <string name="device_capabilities_storage_device_used">端末の使用率</string>
+    <string name="device_capabilities_storage_percent">%1$d%%</string>
+    <string name="device_capabilities_storage_less_than_one_percent">1%未満</string>
+    <string name="device_capabilities_storage_cloud_count">%1$d曲（クラウド）</string>
+    <string name="device_capabilities_storage_unavailable_count">%1$d件の読み取り不可ファイル</string>
+    <string name="device_capabilities_playback_path_title">再生経路</string>
+    <string name="device_capabilities_buffer_frames">%1$dフレーム/バッファ</string>
+    <string name="device_capabilities_hifi_pcm_float">Hi-Fi PCM Float</string>
+    <string name="device_capabilities_hifi_pcm_float_supporting">32ビット浮動小数点出力パス</string>
+    <string name="device_capabilities_memory_title">メモリ</string>
+    <string name="device_capabilities_memory_available_of">空き容量（合計%1$s）</string>
+    <string name="device_capabilities_offload_title">オフロード対応フォーマット</string>
+    <string name="device_capabilities_offload_empty">ハードウェアオフロード対応の圧縮フォーマットは検出されませんでした</string>
+    <string name="device_capabilities_outputs_title">検出された出力先</string>
+    <string name="device_capabilities_outputs_empty">Androidから報告された出力経路はありません</string>
+    <string name="device_capabilities_renderers_count">%1$s個のレンダラー</string>
+    <string name="device_capabilities_formats_title">フォーマット互換性</string>
+    <string name="device_capabilities_formats_supported_count">%1$dトラック対応</string>
+    <string name="device_capabilities_formats_unknown_count">%1$d件の不明なフォーマット</string>
+    <string name="device_capabilities_format_unsupported">デコーダーなし</string>
+    <string name="device_capabilities_format_hardware">ハードウェアデコーダー</string>
+    <string name="device_capabilities_format_software">ソフトウェアデコーダー</string>
+    <string name="device_capabilities_format_offload">オフロード</string>
+    <string name="device_capabilities_format_library_count">ライブラリ内に%1$d件</string>
+    <string name="device_capabilities_findings_title">互換性チェック結果</string>
+    <string name="device_capabilities_finding_clear_title">大きな互換性の問題はありません</string>
+    <string name="device_capabilities_finding_clear_body">インデックス済みのトラックは、このデバイスのAndroidデコーダーに対応しています</string>
+    <string name="device_capabilities_finding_unsupported_title">%1$dトラックがネイティブデコードできない可能性があります</string>
+    <string name="device_capabilities_finding_unsupported_body">確認が必要なフォーマット: %1$s</string>
+    <string name="device_capabilities_finding_resample_title">%1$d件のローカルトラックがリサンプリングされる可能性があります</string>
+    <string name="device_capabilities_finding_resample_body">ライブラリ内の最大値は%1$dHzで、現在の出力サンプリングレートを超えています</string>
+    <string name="device_capabilities_finding_unknown_title">%1$dトラックのメタデータが不明です</string>
+    <string name="device_capabilities_finding_unknown_body">ライブラリをフル再スキャンすると、不足しているMIME、ビットレート、サンプリングレートを取得できる場合があります</string>
+    <string name="device_capabilities_more_count">ほか%1$d件</string>
+    <string name="device_capabilities_output_builtin">内蔵出力</string>
+    <string name="device_capabilities_output_bluetooth">Bluetoothオーディオ</string>
+    <string name="device_capabilities_output_usb">USBオーディオ</string>
+    <string name="device_capabilities_output_wired">有線オーディオ</string>
+    <string name="device_capabilities_output_digital">デジタル出力</string>
+    <string name="device_capabilities_output_other">その他の出力</string>
+    <string name="presentation_batch_g_ai_token_input">入力</string>
+    <string name="presentation_batch_g_ai_token_output">出力</string>
+    <string name="presentation_batch_g_ai_token_thought">思考</string>
+    <string name="presentation_batch_g_ai_token_count">%1$s: %2$s</string>
+    <string name="presentation_batch_g_ai_usage_date_pattern">M月d日 HH:mm</string>
+    <string name="presentation_batch_g_artist_section_multi_parsing">複数アーティストの解析</string>
+    <string name="presentation_batch_g_artist_item_char_delimiters">区切り文字</string>
+    <string name="presentation_batch_g_artist_item_char_delimiters_current">現在: %1$s</string>
+    <string name="presentation_batch_g_artist_item_word_delimiters">区切り語</string>
+    <string name="presentation_batch_g_artist_word_none">なし</string>
+    <string name="presentation_batch_g_artist_word_current_prefix">現在: %1$s</string>
+    <string name="presentation_batch_g_artist_word_ellipsis">…</string>
+    <string name="presentation_batch_g_artist_cd_configure">設定</string>
+    <string name="presentation_batch_g_artist_extract_from_title">タイトルからアーティストを抽出</string>
+    <string name="presentation_batch_g_artist_extract_from_title_sub">曲名内のfeat.、ft.、withを検出</string>
+    <string name="presentation_batch_g_artist_section_library_org">ライブラリの整理</string>
+    <string name="presentation_batch_g_artist_group_by_album_artist">アルバムアーティストでグループ化</string>
+    <string name="presentation_batch_g_artist_group_by_album_artist_sub">コラボアルバムをメインアーティストの下に表示</string>
+    <string name="presentation_batch_g_artist_info_title">複数アーティストの解析について</string>
+    <string name="presentation_batch_g_artist_info_body">PixelMusicは、区切り文字（/、;、&amp;）と区切り語（feat.、ft.、vs.、x）を使ってアーティストタグを分割します。区切り語は大文字・小文字を区別しません。
+
+「タイトルからアーティストを抽出」をオンにすると、曲名に含まれる (feat. Artist) などの表記を検出します。
+
+バックスラッシュ（\\）を使うと、区切り文字をエスケープできます。</string>
+    <string name="presentation_batch_g_artist_example_arrow"> → </string>
+    <string name="presentation_batch_g_artist_examples_title">例</string>
+    <string name="presentation_batch_g_artist_ex_1_in">\"Artist1/Artist2\"</string>
+    <string name="presentation_batch_g_artist_ex_1_out">Artist1, Artist2</string>
+    <string name="presentation_batch_g_artist_ex_2_in">\"Drake feat. Rihanna\"</string>
+    <string name="presentation_batch_g_artist_ex_2_out">Drake, Rihanna</string>
+    <string name="presentation_batch_g_artist_ex_3_in">\"Marshmello x Bastille\"</string>
+    <string name="presentation_batch_g_artist_ex_3_out">Marshmello, Bastille</string>
+    <string name="presentation_batch_g_artist_ex_4_in">\"Song (ft. B)\"（A）</string>
+    <string name="presentation_batch_g_artist_ex_4_out">A, B</string>
+    <string name="presentation_batch_g_artist_ex_5_in">\"AC\\DC\"</string>
+    <string name="presentation_batch_g_artist_ex_5_out">AC/DC（エスケープ済み）</string>
+    <string name="presentation_batch_g_artist_topbar_title">アーティスト</string>
+    <string name="presentation_batch_g_artist_rescan_banner_title">再スキャンが必要です</string>
+    <string name="presentation_batch_g_artist_rescan_banner_body">アーティスト設定が変更されました。反映するにはライブラリを再スキャンしてください。</string>
+    <string name="presentation_batch_g_artist_rescan_scanning">スキャン中…</string>
+    <string name="presentation_batch_g_artist_rescan">再スキャン</string>
+    <string name="presentation_batch_g_topbar_beta_letter">β</string>
+    <string name="presentation_batch_g_topbar_beta">ベータ</string>
+    <string name="presentation_batch_g_topbar_cd_telegram">Telegram</string>
+    <string name="presentation_batch_g_topbar_cd_changelog">更新履歴</string>
+    <string name="presentation_batch_g_topbar_cd_settings">設定</string>
+    <string name="presentation_batch_g_lyrics_mode_synced">同期</string>
+    <string name="presentation_batch_g_lyrics_mode_static">通常</string>
+    <string name="presentation_batch_g_lyrics_cd_options">歌詞のオプション</string>
+    <string name="presentation_batch_g_streaming_title">クラウドストリーミング</string>
+    <string name="presentation_batch_g_streaming_subtitle">クラウドアカウントから音楽をストリーミング再生</string>
+    <string name="presentation_batch_g_sort_source">ソース</string>
+    <string name="presentation_batch_g_sort_order">順序</string>
+    <string name="presentation_batch_g_sort_descending">降順</string>
+    <string name="presentation_batch_g_sort_ascending">昇順</string>
+    <string name="presentation_batch_g_sort_original_order">元の順序</string>
+    <string name="presentation_batch_g_sort_tap_ascending">タップして昇順に切り替え</string>
+    <string name="presentation_batch_g_sort_tap_descending">タップして降順に切り替え</string>
+    <string name="presentation_batch_g_sort_keeps_order">この並び替えでは元の順序を維持します</string>
+    <string name="presentation_batch_g_cd_switch_on">スイッチはオンです</string>
+    <string name="presentation_batch_g_file_explorer_cd_close">閉じる</string>
+    <string name="presentation_batch_g_file_explorer_cd_refresh">更新</string>
+    <string name="presentation_batch_g_file_explorer_cd_done">完了</string>
+    <string name="presentation_batch_g_file_explorer_done">完了</string>
+    <string name="presentation_batch_g_file_explorer_hint">デフォルトではすべてスキャン対象です。除外したいフォルダをタップして選択してください。</string>
+    <string name="presentation_batch_g_file_explorer_empty_folders">サブフォルダはありません</string>
+    <string name="presentation_batch_g_file_explorer_cd_navigate_up">上の階層へ</string>
+    <string name="presentation_batch_g_file_explorer_cd_go_root">ルートへ移動</string>
+    <string name="presentation_batch_g_daily_mix_queue_name">Daily Mix</string>
+    <string name="presentation_batch_g_daily_mix_heading">DAILY MIX</string>
+    <string name="presentation_batch_g_daily_mix_based_on_history">再生履歴に基づく</string>
+    <string name="presentation_batch_g_daily_mix_see_all">Daily Mixをすべて表示</string>
+    <string name="presentation_batch_g_selection_one_song">曲を選択中</string>
+    <string name="presentation_batch_g_selection_n_songs">曲を選択中</string>
+    <string name="presentation_batch_g_selection_cd_share">選択した曲を共有</string>
+    <string name="presentation_batch_g_selection_cd_like">選択した曲をお気に入りに追加</string>
+    <string name="presentation_batch_g_selection_play">再生</string>
+    <string name="presentation_batch_g_selection_all">すべて</string>
+    <string name="presentation_batch_g_selection_deselect">解除</string>
+    <string name="presentation_batch_g_selection_cd_more">その他のオプション</string>
+    <string name="presentation_batch_g_selection_options">オプション</string>
+    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
+    <string name="presentation_batch_g_list_song_artist_album">%1$s・%2$s</string>
+    <string name="presentation_batch_g_list_cd_selected">選択中</string>
+    <string name="presentation_batch_g_list_cd_more_for_title">%1$sのその他のオプション</string>
+    <string name="presentation_batch_g_list_cd_album_art_for">%1$sのアルバムアート</string>
+    <string name="presentation_batch_g_list_cd_playing">再生中</string>
+    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
+    <string name="presentation_batch_g_stats_overview_title">再生統計</string>
+    <string name="presentation_batch_g_stats_overview_total_plays">合計再生回数</string>
+    <string name="presentation_batch_g_stats_overview_avg_per_day">1日平均</string>
+    <string name="presentation_batch_g_stats_overview_top_track">最も聴いた曲</string>
+    <string name="presentation_batch_g_stats_overview_top_track_line">%1$s・%2$d回再生</string>
+    <string name="presentation_batch_g_recently_played_title">最近再生した曲</string>
+    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
+    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
+    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
+    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
+    <string name="presentation_batch_g_lyrics_offset_zero">0秒</string>
+    <!-- Formatted with getString(..., floatSeconds) -->
+    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1f秒</string>
+    <string name="presentation_batch_g_playstore_open">Playストアを開く</string>
+    <string name="presentation_batch_g_playstore_continue_beta">ベータ版を続ける</string>
+    <string name="presentation_batch_g_playstore_link_pending">PlayストアのリンクはGitHub設定から有効化されます</string>
+    <string name="presentation_batch_g_playstore_title">PixelMusicがGoogle Playで公開されました</string>
+    <string name="presentation_batch_g_playstore_body">ベータ版の提供を継続しつつ、Google Playの安定版チャンネルでリリースアップデートを受け取れます。</string>
+    <string name="presentation_batch_g_playstore_app_name">PixelMusic</string>
+    <string name="presentation_batch_g_playstore_release_announcement">リリースのお知らせ</string>
+    <string name="presentation_batch_g_playstore_coming_soon">近日公開</string>
+    <string name="presentation_batch_g_genre_sort_title">並び替えと再生</string>
+    <string name="presentation_batch_g_genre_sort_shuffle">シャッフル</string>
+    <string name="presentation_batch_g_genre_sort_by">並び替え</string>
+    <string name="presentation_batch_g_genre_sort_artist">アーティスト</string>
+    <string name="presentation_batch_g_genre_sort_album">アルバム</string>
+    <string name="presentation_batch_g_genre_sort_title_opt">タイトル</string>
+    <string name="presentation_batch_g_cd_selected">選択中</string>
+    <string name="presentation_batch_g_changelog_title">更新履歴</string>
+    <string name="presentation_batch_g_changelog_view_github">GitHubで表示</string>
+    <string name="presentation_batch_g_presets_saved_title">保存済みプリセット</string>
+    <string name="presentation_batch_g_presets_empty">カスタムプリセットはまだ保存されていません</string>
+    <string name="presentation_batch_g_presets_cd_unpin">ピン留めを解除</string>
+    <string name="presentation_batch_g_presets_cd_pin">ピン留め</string>
+    <string name="presentation_batch_g_presets_cd_rename">名前を変更</string>
+    <string name="presentation_batch_g_presets_cd_delete">削除</string>
+    <string name="presentation_batch_g_beta_sheet_version">Beta 0.7.0</string>
+    <string name="presentation_batch_g_beta_sheet_welcome_title">PixelMusic 0.7.0-betaへようこそ</string>
+    <string name="presentation_batch_g_beta_sheet_welcome_body">現在ベータ版を使用しています。不具合やクラッシュ、試験運用機能が含まれる場合があります。問題を見つけた際は報告にご協力ください。</string>
+    <string name="presentation_batch_g_beta_sheet_expect_title">ベータ版について</string>
+    <string name="presentation_batch_g_beta_sheet_expect_1">予期しない不具合やクラッシュ、未完成の機能が含まれる場合があります。</string>
+    <string name="presentation_batch_g_beta_sheet_expect_2">一部の機能は予告なく変更または削除されることがあります。</string>
+    <string name="presentation_batch_g_beta_sheet_expect_3">ベータ版は安定版よりも動作が不安定になる場合があります。</string>
+    <string name="presentation_batch_g_beta_sheet_expect_4">既知の問題を報告する前に、最新のアップデートがないか確認してください。</string>
+    <string name="presentation_batch_g_beta_sheet_expect_summary">テスト中に変更・不具合・改善が起こり得る点について</string>
+    <string name="presentation_batch_g_beta_sheet_github_title">GitHub Issueへのショートカット</string>
+    <string name="presentation_batch_g_beta_sheet_github_body">まずは既存のIssueを検索し、不具合・クラッシュ・要望・質問ごとに分けて報告してください。</string>
+    <string name="presentation_batch_g_beta_sheet_open_issues">既存のIssueを開く</string>
+    <string name="presentation_batch_g_beta_sheet_report_bug">不具合やクラッシュを報告</string>
+    <string name="presentation_batch_g_beta_sheet_report_body">再現手順、期待される動作、実際の動作、端末やOSの情報を記載してください。</string>
+    <string name="presentation_batch_g_beta_sheet_report_title">報告方法</string>
+    <string name="presentation_batch_g_beta_sheet_report_summary">新しいIssueを作成する前のチェックリスト</string>
+    <string name="presentation_batch_g_beta_sheet_before_title">Issueを作成する前に</string>
+    <string name="presentation_batch_g_beta_sheet_before_1">重複を避けるため、オープン中およびクローズ済みのIssueを検索してください。</string>
+    <string name="presentation_batch_g_beta_sheet_before_2">PixelMusicを最新バージョンに更新し、問題が継続するか確認してください。</string>
+    <string name="presentation_batch_g_beta_sheet_before_3">アプリを再起動しても問題が再現するか確認してください。</string>
+    <string name="presentation_batch_g_beta_sheet_before_4">再現を試み、具体的な手順を書き出してください。</string>
+    <string name="presentation_batch_g_beta_sheet_issue_type_title">どの種類のIssueですか？</string>
+    <string name="presentation_batch_g_beta_sheet_issue_type_bug">バグ報告: 動作が正しくない場合</string>
+    <string name="presentation_batch_g_beta_sheet_issue_type_feature">機能リクエスト: 新機能や改善を提案したい場合</string>
+    <string name="presentation_batch_g_beta_sheet_issue_type_question">質問: Discussionsが有効ならそちらを、なければ質問ラベル付きでIssueを作成してください</string>
+    <string name="presentation_batch_g_beta_sheet_bug_title">バグ報告</string>
+    <string name="presentation_batch_g_beta_sheet_bug_summary_text">不具合やクラッシュが発生した際は、以下の項目をコピーして記載してください。</string>
+    <string name="presentation_batch_g_beta_sheet_bug_template_title">バグ報告</string>
+    <string name="presentation_batch_g_beta_sheet_bug_summary">概要:</string>
+    <string name="presentation_batch_g_beta_sheet_bug_expected">期待される動作:</string>
+    <string name="presentation_batch_g_beta_sheet_bug_actual">現在の動作:</string>
+    <string name="presentation_batch_g_beta_sheet_bug_steps">再現手順: 1. 2. 3.</string>
+    <string name="presentation_batch_g_beta_sheet_bug_frequency">発生頻度: 常に / 時々 / まれに</string>
+    <string name="presentation_batch_g_beta_sheet_bug_screenshot">スクリーンショット・動画（可能な場合）</string>
+    <string name="presentation_batch_g_beta_sheet_bug_logs">ログ・スタックトレース（可能な場合）</string>
+    <string name="presentation_batch_g_beta_sheet_env_title">環境</string>
+    <string name="presentation_batch_g_beta_sheet_env_version">PixelMusicのバージョン:</string>
+    <string name="presentation_batch_g_beta_sheet_env_source">入手元: GitHubリリース、デバッグビルド、ナイトリービルドなど</string>
+    <string name="presentation_batch_g_beta_sheet_env_android">Androidバージョン:</string>
+    <string name="presentation_batch_g_beta_sheet_env_device">端末モデル:</string>
+    <string name="presentation_batch_g_beta_sheet_env_extra">補足情報: SDカードの使用状況、特別な設定、権限など</string>
+    <string name="presentation_batch_g_beta_sheet_feature_title">機能リクエスト</string>
+    <string name="presentation_batch_g_beta_sheet_feature_summary">新機能や改善を提案する際は、以下の項目をコピーして記載してください。</string>
+    <string name="presentation_batch_g_beta_sheet_feature_problem">課題: 解決したい問題は何ですか？</string>
+    <string name="presentation_batch_g_beta_sheet_feature_solution">提案する解決策: どのように動作してほしいですか？</string>
+    <string name="presentation_batch_g_beta_sheet_feature_alternatives">検討した代替案: 他のアプローチはありますか？</string>
+    <string name="presentation_batch_g_beta_sheet_feature_scope">対象範囲: どの画面や操作に関係しますか？</string>
+    <string name="presentation_batch_g_beta_sheet_feature_mockup">モックアップや参考画像（可能な場合）</string>
+    <string name="presentation_batch_g_beta_sheet_quality_title">タイトル、プライバシー、範囲</string>
+    <string name="presentation_batch_g_beta_sheet_quality_summary">確認しやすく、安全に共有できる報告にするために</string>
+    <string name="presentation_batch_g_beta_sheet_title_examples_title">分かりやすいIssueタイトルの例</string>
+    <string name="presentation_batch_g_beta_sheet_title_example_1">イコライザー: プリセットタブ切り替え時にインジケーターがずれる</string>
+    <string name="presentation_batch_g_beta_sheet_title_example_2">検索: 入力が空のときに履歴一覧が表示されない</string>
+    <string name="presentation_batch_g_beta_sheet_title_example_3">機能要望: プレイリストの並び替えに「最近追加した順」を追加</string>
+    <string name="presentation_batch_g_beta_sheet_avoid_title">避けていただきたい内容</string>
+    <string name="presentation_batch_g_beta_sheet_avoid_1">「動かない」などの曖昧な報告</string>
+    <string name="presentation_batch_g_beta_sheet_avoid_2">1つのIssueに無関係な複数の問題をまとめること</string>
+    <string name="presentation_batch_g_beta_sheet_avoid_3">個人情報が含まれたままのログやスクリーンショット</string>
+    <string name="presentation_batch_g_beta_sheet_privacy_title">プライバシーに関する注意</string>
+    <string name="presentation_batch_g_beta_sheet_privacy_body">ログ、スクリーンショット、動画を投稿する前に、個人情報や機密情報を削除してください。</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_title">ナイトリービルド</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_summary">通常リリースとの違いと、問題発生時に記載すべき情報</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_body">ナイトリービルドは最新のコミットから自動生成されるため、未完成の変更や一時的な不具合、リグレッションが含まれる場合があります。公式リリースよりも実験的な位置づけです。</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_access">利用可能な場合は、リポジトリのGitHub Actionsワークフローのアーティファクトから入手できます。</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_report_title">ナイトリービルドの問題報告</string>
+    <string name="presentation_batch_g_beta_sheet_nightly_report_body">ナイトリービルドで発生した問題を報告する際は、公式リリースではなくナイトリービルドであることを必ず明記してください。可能であれば、ビルド日時、ワークフロー実行名・番号、コミットSHAも添えてください。最新の公式リリースでも同じ問題が発生するかどうかも確認してください。</string>
+    <string name="presentation_batch_g_beta05_title">v1.6.08アップデート</string>
+    <string name="presentation_batch_g_beta05_clean_install_title">v1.6.08の新機能</string>
+    <string name="presentation_batch_g_beta05_clean_install_body">• <b>検索から即座に再生:</b> 検索結果の曲をタップしてすぐに再生できます。\n• <b>刷新された「探索」:</b> Expressiveヒーローバナー、Bentoグリッド、ムードフィルターチップを搭載。\n• <b>さらに高速なライブラリ:</b> 読み込み速度と画面遷移のレスポンスを向上。\n• <b>安定性の向上:</b> スムーズな曲切り替えとミックス生成を実現。</string>
+    <string name="presentation_batch_g_beta05_if_wrong_meta_title">「探索」タブを刷新</string>
+    <string name="presentation_batch_g_beta05_if_wrong_meta_body">「探索」タブ全体で、洗練された新しいMaterial 3 Expressiveレイアウトをお楽しみください</string>
+    <string name="presentation_batch_g_beta05_dont_show">今後は表示しない</string>
+    <string name="presentation_batch_g_beta05_got_it">了解</string>
+    <string name="presentation_batch_g_album_sel_count">%1$d枚のアルバム</string>
+    <string name="presentation_batch_g_album_sel_selected">選択中</string>
+    <string name="presentation_batch_g_album_sel_queue_hint">選択した順番どおりにキューに追加して再生します</string>
+    <string name="presentation_batch_g_album_sel_limit">1回の選択上限: %1$d枚のアルバム</string>
+    <string name="presentation_batch_g_album_sel_add_queue_play">キューに追加して再生</string>
+    <string name="presentation_batch_g_app_name">PixelMusic</string>
+    <string name="presentation_batch_g_app_tagline">ミュージックプレイヤー</string>
+    <string name="presentation_batch_g_brick_high">ハイスコア %1$d</string>
+    <string name="presentation_batch_g_brick_cd_close">閉じる</string>
+    <string name="presentation_batch_g_brick_stat_score">スコア</string>
+    <string name="presentation_batch_g_brick_stat_lvl">レベル %1$d</string>
+    <string name="presentation_batch_g_brick_stat_lives">ライフ</string>
+    <string name="presentation_batch_g_brick_level_complete">ステージクリア！</string>
+    <string name="presentation_batch_g_brick_game_over">ゲームオーバー</string>
+    <string name="presentation_batch_g_brick_score_line">スコア: %1$d</string>
+    <string name="presentation_batch_g_brick_try_again">もう一度プレイしますか？</string>
+    <string name="presentation_batch_g_brick_next_level">次のステージ</string>
+    <string name="presentation_batch_g_brick_restart">最初からやり直す</string>
+    <string name="presentation_batch_g_brick_tap_relaunch">タップして発射</string>
+    <string name="presentation_batch_g_brick_play_random">ランダムに曲を再生</string>
+    <string name="presentation_batch_g_brick_title">ブロック崩し</string>
+    <string name="presentation_batch_g_brick_high_score">ハイスコア %1$d</string>
+    <string name="presentation_batch_g_brick_play">プレイ</string>
+    <string name="presentation_batch_g_brick_drag_paddle">ドラッグしてパドルを操作</string>
+    <string name="presentation_batch_g_backup_restore_modules">モジュールを復元</string>
+    <string name="presentation_batch_g_backup_restoring">復元中</string>
+    <string name="presentation_batch_g_backup_restore_selected">選択した項目を復元</string>
+    <string name="presentation_batch_g_backup_details">バックアップの詳細</string>
+    <string name="presentation_batch_g_backup_created">作成日時</string>
+    <string name="presentation_batch_g_backup_app_version">アプリバージョン</string>
+    <string name="presentation_batch_g_backup_schema">スキーマ</string>
+    <string name="presentation_batch_g_backup_device">デバイス</string>
+    <string name="presentation_batch_g_backup_unknown">不明</string>
+    <string name="presentation_batch_g_backup_modules_selected">%2$d個中%1$d個のモジュールを選択</string>
+    <string name="presentation_batch_g_backup_transfer_progress">転送中…</string>
+    <string name="presentation_batch_g_backup_cd_select_all">すべて選択</string>
+    <string name="presentation_batch_g_backup_cd_clear_selection">選択を解除</string>
+    <string name="presentation_batch_g_backup_entries_will_replace">%1$d件・現在のデータを上書き</string>
+    <string name="presentation_batch_g_backup_warnings_count_single">1件の問題を検出</string>
+    <string name="presentation_batch_g_backup_warnings_count_multiple">%1$d件の問題を検出</string>
+    <string name="presentation_batch_g_backup_warnings_expand_hint">タップして失敗したIDと警告を表示</string>
+    <string name="presentation_batch_g_backup_warnings_collapse_hint">タップして折りたたむ</string>
+    <string name="presentation_batch_g_backup_warnings_collapse_btn">折りたたむ</string>
+    <string name="presentation_batch_g_player_cd_cloud_stream">クラウドストリーム</string>
+    <string name="presentation_batch_g_player_cd_collapse">プレイヤーを折りたたむ</string>
+    <string name="presentation_batch_g_player_cd_cast">キャスト</string>
+    <string name="presentation_batch_g_player_cd_bluetooth">Bluetooth</string>
+    <string name="presentation_batch_g_player_cd_local_playback">ローカル再生</string>
+    <string name="presentation_batch_g_player_connecting">接続中…</string>
+    <string name="presentation_batch_g_player_cd_queue">キュー</string>
+    <string name="presentation_batch_g_player_cd_lyrics">歌詞</string>
+    <string name="presentation_batch_g_cast_subtitle_session">キャストセッション</string>
+    <string name="presentation_batch_g_cast_connecting">接続中</string>
+    <string name="presentation_batch_g_cast_connected">接続済み</string>
+    <string name="presentation_batch_g_cast_this_phone">このスマートフォン</string>
+    <string name="presentation_batch_g_cast_bluetooth_audio">Bluetoothオーディオ</string>
+    <string name="presentation_batch_g_cast_local_playback">ローカル再生</string>
+    <string name="presentation_batch_g_cast_playing">再生中</string>
+    <string name="presentation_batch_g_cast_paused">一時停止中</string>
+    <string name="presentation_batch_g_cast_perm_title">接続の準備</string>
+    <string name="presentation_batch_g_cast_perm_body">キャスト、Bluetoothオーディオ、スピーカーを連携させるため、付近のデバイスと現在のWi‑Fiへのアクセスを許可してください。</string>
+    <string name="presentation_batch_g_cast_perm_nearby_title">付近のデバイス</string>
+    <string name="presentation_batch_g_cast_perm_nearby_desc">接続中のBluetoothオーディオ機器の情報を読み取り、操作するために必要です</string>
+    <string name="presentation_batch_g_cast_perm_location_title">Wi‑Fi用の位置情報</string>
+    <string name="presentation_batch_g_cast_perm_location_desc">対応キャストデバイスを検出するため、接続中のWi‑Fiネットワーク（SSID）の取得にAndroidの位置情報権限が必要です</string>
+    <string name="presentation_batch_g_cast_allow_access">アクセスを許可</string>
+    <string name="presentation_batch_g_cast_perm_footer">これらの権限は、キャストや付近のスピーカー操作、オーディオ同期などデバイス連携の目的でのみ使用します</string>
+    <string name="presentation_batch_g_cast_title_connect">デバイスを接続</string>
+    <string name="presentation_batch_g_cast_scanning_nearby">付近をスキャン中</string>
+    <string name="presentation_batch_g_cast_tab_controls">コントロール</string>
+    <string name="presentation_batch_g_cast_tab_devices">デバイス</string>
+    <string name="presentation_batch_g_cast_connectivity">接続</string>
+    <string name="presentation_batch_g_cast_turn_on_wifi_bt">Wi-FiまたはBluetoothをオンにする</string>
+    <string name="presentation_batch_g_cast_manage_radios">ワイヤレス設定の管理と再スキャン</string>
+    <string name="presentation_batch_g_cast_cd_refresh_connections">接続を更新</string>
+    <string name="presentation_batch_g_cast_cd_refresh_devices">デバイスを更新</string>
+    <string name="presentation_batch_g_cast_nearby_devices">付近のデバイス</string>
+    <string name="presentation_batch_g_cast_nearby_title">付近のデバイス</string>
+    <string name="presentation_batch_g_cast_nearby_desc">接続中のBluetoothオーディオデバイスを検出・操作するために必要です</string>
+    <string name="presentation_batch_g_cast_tap_to_connect">タップして接続</string>
+    <string name="presentation_batch_g_cast_no_devices_yet">デバイスが見つかりません</string>
+    <string name="presentation_batch_g_cast_disconnect">接続解除</string>
+    <string name="presentation_batch_g_cast_volume_device">デバイスの音量</string>
+    <string name="presentation_batch_g_cast_volume_phone">スマートフォンの音量</string>
+    <string name="presentation_batch_g_cast_searching">デバイスを検索中…</string>
+    <string name="presentation_batch_g_cast_searching_hint">テレビやスピーカーの電源が入っており、同じWi‑Fiネットワークに接続されていることを確認してください</string>
+    <string name="presentation_batch_g_cast_status_connected">接続済み</string>
+    <string name="presentation_batch_g_cast_status_available_connect">接続可能</string>
+    <string name="presentation_batch_g_cast_status_connecting">接続中</string>
+    <string name="presentation_batch_g_cast_status_available">利用可能</string>
+    <string name="presentation_batch_g_cast_cd_battery">バッテリー残量</string>
+    <string name="presentation_batch_g_cast_cd_volume_level">音量レベル</string>
+    <string name="presentation_batch_g_cast_wifi">Wi-Fi</string>
+    <string name="presentation_batch_g_cast_wifi_off">オフ</string>
+    <string name="presentation_batch_g_cast_wifi_connected">接続済み</string>
+    <string name="presentation_batch_g_cast_wifi_on">オン</string>
+    <string name="presentation_batch_g_cast_bluetooth">Bluetooth</string>
+    <string name="presentation_batch_g_cast_bt_connected">接続済み</string>
+    <string name="presentation_batch_g_cast_bt_on">オン</string>
+    <string name="presentation_batch_g_cast_bt_off">オフ</string>
+    <string name="presentation_batch_g_cast_connections_off_title">ワイヤレス接続がオフです</string>
+    <string name="presentation_batch_g_cast_connections_off_body">付近のデバイスを検出するには、Wi‑FiまたはBluetoothをオンにしてください</string>
+    <string name="presentation_batch_g_cast_turn_on_wifi">Wi‑Fiをオンにする</string>
+    <string name="presentation_batch_g_cast_open_bluetooth">Bluetoothを開く</string>
+    <string name="presentation_batch_g_cast_cd_disconnect_icon">接続解除</string>
+    <string name="presentation_batch_g_cast_connecting_ellipsis">接続中…</string>
+
+    <string name="presentation_batch_g_changelog_sec_highlights">ハイライト</string>
+    <string name="presentation_batch_g_changelog_sec_improvements">改善点</string>
+    <string name="presentation_batch_g_changelog_sec_fixes">不具合修正</string>
+    <string name="presentation_batch_g_changelog_sec_whats_new">新機能</string>
+    <string name="presentation_batch_g_changelog_sec_whats_new_lower">新機能</string>
+    <string name="presentation_batch_g_changelog_sec_added">追加</string>
+    <string name="presentation_batch_g_changelog_sec_changed">変更</string>
+    <string name="presentation_batch_g_changelog_sec_fixed">修正</string>
+    <string-array name="presentation_batch_g_changelog_060_whats_new">
+        <item>車内再生向けのAndroid Autoに対応しました。</item>
+        <item>Wear OSに対応し、ウォッチからの再生操作を強化しました。</item>
+        <item>Telegram、NetEase、QQ Music、Googleドライブとのクラウド連携を拡充しました。</item>
+        <item>「最近再生した曲」とキューの永続復元により、前回の続きからすぐに再生できます。</item>
+        <item>バックアップと復元v3およびアカウント管理ツールを追加しました。</item>
+        <item>手動検索フォールバックや保存機能の改善により、歌詞機能がより賢くなりました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_060_improvements">
+        <item>起動、ライブラリ、キュー、プレイヤー操作全体のパフォーマンスを大幅に改善しました。</item>
+        <item>プレイヤー、キャスト、歌詞、アーティスト、ジャンル画面をより快適に使えるよう刷新しました。</item>
+        <item>画面遷移と検索の安定性を高め、ルート処理の安全性を向上しました。</item>
+        <item>より多くのデバイスやフォーマットで再生互換性を改善しました。</item>
+        <item>曲、アルバム、プレイリストの複数選択機能を拡充しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_060_fixes">
+        <item>キューとシャッフルの動作がより安定して予測しやすくなりました。</item>
+        <item>バックグラウンド再生やキャスト時の細かな不具合を修正しました。</item>
+        <item>スリープタイマー、ファイルタブの遷移、アルバムアーティスト関連のクラッシュを修正しました。</item>
+        <item>ウィジェットの読み込みとサービスの安定性を改善し、発熱やメモリ消費を軽減しました。</item>
+        <item>アプリ全体の細かな不具合修正とUIのブラッシュアップを行いました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_highlights">
+        <item>Material 3 Expressive UIアップデート</item>
+        <item>10バンドイコライザーとエフェクト</item>
+        <item>新しいライブラリ同期フロー</item>
+        <item>AI連携（Geminiモデル）</item>
+        <item>M3Uプレイリストのインポート・エクスポート</item>
+        <item>Deezerアーティスト画像の連携</item>
+        <item>カスタムプレイリストカバー</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_improvements">
+        <item>設定アーキテクチャの刷新</item>
+        <item>キューとプレイヤーのアニメーション</item>
+        <item>ベースラインプロファイルとパフォーマンス改善</item>
+        <item>同期タイミング調整付きの歌詞システム改善</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_050_fixes">
+        <item>キャストの安定性を改善</item>
+        <item>プレイヤーシートの安定性を改善</item>
+        <item>全般的な不具合修正とコード整理</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_040_highlights">
+        <item>ナビゲーションの大幅な刷新</item>
+        <item>ソースフォルダを選択できる新しいファイルエクスプローラー</item>
+        <item>新しい接続機能とキャスト機能</item>
+        <item>リモートデバイス間でのシームレスな継続再生</item>
+        <item>曲間のギャップレス再生</item>
+        <item>クロスフェード調整</item>
+        <item>カスタムトランジション機能（プレイリスト限定）</item>
+        <item>アプリを閉じた後の再生継続</item>
+        <item>UIの最適化</item>
+        <item>再生統計機能の改善</item>
+        <item>機能を強化した新しいキュー操作</item>
+        <item>各種ファイル形式の再生・メタデータ編集の互換性向上</item>
+        <item>権限管理の改善</item>
+        <item>軽微な不具合の修正</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_whats_new">
+        <item>再生傾向をより詳しく確認できる新しい再生統計ハブを追加しました。</item>
+        <item>ローカルファイルをすぐに開いて再生できるフローティングクイックプレイヤーを追加しました。</item>
+        <item>ツリー表示とプレイリスト風の表示に対応したフォルダタブを追加しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_improvements">
+        <item>Material 3 UI全体を見直し、よりクリーンで統一感のある体験に仕上げました。</item>
+        <item>メタデータ編集でアルバムアートの変更に対応しました。</item>
+        <item>アプリ全体のアニメーションと画面遷移を滑らかにしました。</item>
+        <item>アーティスト画面のレイアウトを刷新し、情報量と視認性を向上しました。</item>
+        <item>Daily MixとYour Mixの生成アルゴリズムを強化し、より多彩で的確な選曲になりました。</item>
+        <item>AIプレイリスト生成機能を強化しました。</item>
+        <item>検索精度と表示を改善し、目的の曲をより素早く見つけられるようになりました。</item>
+        <item>対応する音声ファイル形式を拡大しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_030_fixes">
+        <item>メタデータの表示崩れを解消し、曲の情報がどこでも正確に表示されるようにしました。</item>
+        <item>通知ショートカットから確実に再生画面へ戻れるように修正しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_added">
+        <item>デバイスから音声をキャストできるChromecastに対応しました。</item>
+        <item>最新機能をアプリ内で確認できる更新履歴を追加しました。</item>
+        <item>埋め込み・外部の両方の.LRCファイルに対応しました。</item>
+        <item>オフライン歌詞に対応しました。</item>
+        <item>曲に合わせて進む同期歌詞に対応しました。</item>
+        <item>キュー全体を確認できる新しい画面を追加しました。</item>
+        <item>キュー内の曲の並び替え・削除に対応しました。</item>
+        <item>ミニプレイヤーのジェスチャー（下スワイプで閉じる）を追加しました。</item>
+        <item>Materialアニメーションを追加しました。</item>
+        <item>外観をカスタマイズできる新しい設定を追加しました。</item>
+        <item>キャッシュを削除する設定を追加しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_changed">
+        <item>ユーザーインターフェースを全面刷新しました。</item>
+        <item>プレイヤー画面を全面刷新しました。</item>
+        <item>ライブラリのパフォーマンスを改善しました。</item>
+        <item>アプリの起動速度を向上しました。</item>
+        <item>AIの選曲精度を向上しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_020_fixed">
+        <item>タグエディタの各種不具合を修正しました。</item>
+        <item>再生通知が消えない不具合を修正しました。</item>
+        <item>アプリがクラッシュする複数の不具合を修正しました。</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_highlights">
+        <item>AI連携の改善と、より賢いプレイリスト生成</item>
+        <item>深い分析と新しいグラフを備えた再生統計の強化</item>
+        <item>すべてのクラウドプロバイダーにおけるライブラリ同期フローの改善</item>
+        <item>アルバムアート対応を含むメタデータ編集の改善</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+        <item>起動、ライブラリ、キュー、プレイヤー操作全体のパフォーマンスを改善</item>
+        <item>よりクリーンで統一感のあるMaterial 3 UIへブラッシュアップ</item>
+        <item>アプリ全体のアニメーションと画面遷移をさらに滑らかに</item>
+        <item>検索の関連性を向上し、より素早い発見を実現</item>
+    </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+        <item>キューとシャッフルの動作を修正し、より安定した再生を実現</item>
+        <item>バックグラウンド再生と通知に関する問題を修正</item>
+        <item>全般的な不具合修正とUIのブラッシュアップ</item>
+    </string-array>
+</resources>
