@@ -253,7 +253,7 @@
     <string name="not_interested">興味なし</string>
     <string name="marked_not_interested">「興味なし」に設定しました</string>
     <string name="action_dislike">低評価</string>
-    <string name="action_disliked">低評価しました</string>
+    <string name="action_disliked">「低評価」に設定しました</string>
     <string name="cd_player_more_options">その他のオプション</string>
     <string name="cd_player_theme">テーマを変更</string>
 
