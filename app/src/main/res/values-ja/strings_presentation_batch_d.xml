@@ -84,7 +84,7 @@
     <string name="presentation_batch_d_eq_band_low_mids">低中音</string>
     <string name="presentation_batch_d_eq_band_high_mids">高中音</string>
     <string name="presentation_batch_d_eq_band_treble">高音</string>
-    <string name="presentation_batch_d_eq_band_bass_low">低音</string>
+    <string name="presentation_batch_d_eq_band_bass_low">重低音</string>
     <string name="presentation_batch_d_eq_band_mid_high">中高音</string>
     <string name="presentation_batch_d_eq_page_n">ページ%1$d</string>
     <string name="presentation_batch_d_eq_reset_duration_cd">時間をリセット</string>
