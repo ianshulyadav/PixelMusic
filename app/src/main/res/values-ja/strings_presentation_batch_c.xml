@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library list errors -->
+    <string name="library_error_loading_songs">曲の読み込みに失敗しました</string>
+    <string name="library_error_loading_albums">アルバムの読み込みに失敗しました</string>
+    <string name="library_error_loading_artists">アーティストの読み込みに失敗しました</string>
+    <string name="library_retry">再試行</string>
+
+    <!-- Library empty (paginated) -->
+    <string name="library_no_songs_in_library_message">ライブラリに曲がありません</string>
+    <string name="library_no_songs_rescan_hint">デバイスに音楽がある場合は、設定からライブラリを再スキャンしてみてください</string>
+    <string name="cd_no_songs_in_library">曲が見つかりません</string>
+
+    <!-- Library action row -->
+    <string name="library_action_new">新規作成</string>
+    <string name="cd_create_new_playlist">新しいプレイリストを作成</string>
+    <string name="cd_import_m3u_playlist">M3Uプレイリストをインポート</string>
+    <string name="cd_locate_current_song">再生中の曲を表示</string>
+    <string name="library_storage_filter_all_songs">すべて</string>
+    <string name="library_storage_filter_local">ローカルのみ</string>
+    <string name="library_storage_filter_telegram">Telegram</string>
+    <string name="library_storage_filter_youtube">YouTube</string>
+    <string name="library_storage_filter_online">クラウド</string>
+    <string name="library_storage_filter_offline">ローカル</string>
+    <string name="library_storage_filter_downloaded_only">ダウンロード済み</string>
+    <string name="cd_sort_options">並び替えオプション</string>
+
+    <!-- Fetch lyrics (manual search fields) -->
+    <string name="lyrics_synced_badge">同期歌詞</string>
+    <string name="song_field_artist_optional">アーティスト（任意）</string>
+
+    <!-- Song picker -->
+    <string name="song_picker_title">曲を追加</string>
+    <string name="cd_confirm_add_songs">選択した曲を追加</string>
+    <string name="song_picker_action_add">追加</string>
+    <string name="song_picker_search_label">曲を検索・絞り込み…</string>
+    <string name="song_picker_filter_favorites">お気に入り</string>
+    <string name="song_picker_error_load_failed">曲の読み込みに失敗しました</string>
+    <string name="song_picker_load_more">さらに読み込む</string>
+
+    <!-- AI playlist sheet -->
+    <string name="cd_ai">Last.fm</string>
+    <string name="ai_playlist_headline_perfect">ぴったりの選曲</string>
+    <string name="ai_playlist_headline_daily_mix">Daily Mix</string>
+    <string name="ai_playlist_subtitle_journey_ready">あなただけのミックスが完成しました</string>
+    <string name="ai_playlist_subtitle_generator">Daily Mixジェネレーター</string>
+    <string name="ai_playlist_description">Last.fmのプロフィールをもとに、あなた好みのミックスをDaily Mixに作成します</string>
+    <string name="ai_playlist_section_size">プレイリストの曲数</string>
+    <string name="ai_playlist_min_songs">最小曲数</string>
+    <string name="ai_playlist_max_songs">最大曲数</string>
+    <string name="ai_playlist_prompt_placeholder">例: ジャンルタグ、アーティスト、似た雰囲気の曲…</string>
+    <string name="ai_playlist_tap_to_retry">タップして再試行</string>
+    <string name="ai_playlist_status_default">おすすめミックスを作成しました</string>
+    <string name="ai_playlist_generating">作成中…</string>
+    <string name="ai_playlist_ready_to_play">再生する</string>
+    <string name="ai_playlist_generate">ミックスを作成</string>
+
+    <!-- Library Empty State -->
+    <string name="lib_empty_songs_all_title">曲がまだありません</string>
+    <string name="lib_empty_songs_all_subtitle">デバイスに音楽を追加するか、クラウドソースを同期して再生を始めましょう</string>
+    <string name="lib_empty_songs_offline_title">ローカル曲が見つかりません</string>
+    <string name="lib_empty_songs_offline_subtitle">別のソースフィルターを試すか、デバイスのライブラリを再スキャンしてください</string>
+    <string name="lib_empty_songs_online_title">クラウド曲が見つかりません</string>
+    <string name="lib_empty_songs_online_subtitle">TelegramやNetEaseの曲を同期するか、ローカルソースに切り替えてください</string>
+    <string name="lib_empty_albums_all_title">アルバムがありません</string>
+    <string name="lib_empty_albums_all_subtitle">ライブラリにアルバム情報のある曲が追加されると、ここに表示されます</string>
+    <string name="lib_empty_albums_offline_title">ローカルのアルバムが見つかりません</string>
+    <string name="lib_empty_albums_offline_subtitle">ローカルのアルバムを表示するには、デバイス内に曲が必要です</string>
+    <string name="lib_empty_albums_online_title">クラウドのアルバムが見つかりません</string>
+    <string name="lib_empty_albums_online_subtitle">アルバム情報のあるクラウド曲を同期すると、ここに表示されます</string>
+    <string name="lib_empty_artists_all_title">アーティストがいません</string>
+    <string name="lib_empty_artists_all_subtitle">曲がライブラリに読み込まれると、アーティストがここに表示されます</string>
+    <string name="lib_empty_artists_offline_title">ローカルのアーティストが見つかりません</string>
+    <string name="lib_empty_artists_offline_subtitle">ローカル曲のアーティスト情報がありません</string>
+    <string name="lib_empty_artists_online_title">クラウドのアーティストが見つかりません</string>
+    <string name="lib_empty_artists_online_subtitle">クラウド曲を同期すると、アーティストがここに表示されます</string>
+    <string name="lib_empty_liked_all_title">お気に入りの曲がまだありません</string>
+    <string name="lib_empty_liked_all_subtitle">再生中にハートアイコンをタップすると、ここに保存されます</string>
+    <string name="lib_empty_liked_offline_title">お気に入りのローカル曲がありません</string>
+    <string name="lib_empty_liked_offline_subtitle">ソースフィルターを切り替えるか、デバイス内の曲をお気に入りに追加してください</string>
+    <string name="lib_empty_liked_online_title">お気に入りのクラウド曲がありません</string>
+    <string name="lib_empty_liked_online_subtitle">TelegramやNetEaseの曲をお気に入りに追加すると、ここに表示されます</string>
+    <string name="lib_empty_folders_title">フォルダが見つかりません</string>
+    <string name="lib_empty_folders_subtitle">音楽が入っている内部ストレージのフォルダがここに表示されます</string>
+    <string name="lib_empty_playlists_title">プレイリストがまだありません</string>
+    <string name="lib_empty_playlists_subtitle">プレイリストを作成して、ライブラリを整理しましょう</string>
+</resources>
