@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AccountsScreen -->
+    <string name="presentation_batch_b_accounts_linked_services">連携サービス</string>
+    <string name="presentation_batch_b_accounts_connected_hero_title">連携済みアカウント</string>
+    <string name="presentation_batch_b_accounts_connected_hero_body">連携プロバイダーをまとめて管理できます</string>
+    <string name="presentation_batch_b_accounts_stat_active">連携中</string>
+    <string name="presentation_batch_b_accounts_stat_available">利用可能</string>
+    <string name="presentation_batch_b_accounts_status_soon">近日対応</string>
+    <string name="presentation_batch_b_accounts_status_connected">接続済み</string>
+    <string name="presentation_batch_b_accounts_open_service">サービスを開く</string>
+    <string name="presentation_batch_b_accounts_coming_soon_short">近日対応</string>
+    <string name="presentation_batch_b_accounts_logging_out">ログアウト中…</string>
+    <string name="presentation_batch_b_accounts_no_linked_title">連携済みアカウントはありません</string>
+    <string name="presentation_batch_b_accounts_no_linked_body">プロバイダーを接続すると、この画面から管理できます</string>
+    <string name="presentation_batch_b_accounts_connect_service">%1$sに接続</string>
+    <string name="presentation_batch_b_accounts_service_paren_coming_soon">%1$s（近日対応）</string>
+    <string name="presentation_batch_b_service_telegram">Telegram</string>
+    <string name="presentation_batch_b_service_netease">NetEase Music</string>
+
+    <!-- PlaylistDetailScreen -->
+    <string name="presentation_batch_b_sort_songs">曲を並び替え</string>
+    <string name="presentation_batch_b_more_options">その他のオプション</string>
+    <string name="presentation_batch_b_play_it">すべて再生</string>
+    <string name="presentation_batch_b_add_songs">曲を追加</string>
+    <string name="presentation_batch_b_add">追加</string>
+    <string name="presentation_batch_b_remove_songs">曲を削除</string>
+    <string name="presentation_batch_b_reorder_songs">曲の順序を変更</string>
+    <string name="presentation_batch_b_reorder">並び替え</string>
+    <string name="presentation_batch_b_reorder_song">曲を並び替え</string>
+    <string name="presentation_batch_b_playlist_empty_title">このプレイリストは空です</string>
+    <string name="presentation_batch_b_playlist_empty_folder_body">このフォルダに曲はありません</string>
+    <string name="presentation_batch_b_playlist_empty_add_hint">「曲を追加」をタップして始めましょう</string>
+    <string name="presentation_batch_b_playlist_options_title">プレイリストのオプション</string>
+    <string name="presentation_batch_b_edit_playlist">プレイリストを編集</string>
+    <string name="presentation_batch_b_delete_playlist">プレイリストを削除</string>
+    <string name="presentation_batch_b_set_default_transition">デフォルトのトランジションを設定</string>
+    <string name="presentation_batch_b_export_playlist">プレイリストをエクスポート</string>
+    <string name="presentation_batch_b_export_as_m3u">M3U形式でエクスポート</string>
+    <string name="presentation_batch_b_export_as_m3u_desc">メディアプレイヤー用のプレイリストファイル</string>
+    <string name="presentation_batch_b_export_as_csv">CSV形式でエクスポート</string>
+    <string name="presentation_batch_b_export_as_csv_desc">表計算ソフト対応・インポートも簡単</string>
+    <string name="presentation_batch_b_export_save">保存</string>
+    <string name="presentation_batch_b_export_share">共有</string>
+    <string name="presentation_batch_b_import_playlist">プレイリストをインポート</string>
+    <string name="presentation_batch_b_import_m3u">M3Uをインポート</string>
+    <string name="presentation_batch_b_import_csv">CSVをインポート</string>
+    <string name="presentation_batch_b_importing">プレイリストをインポート中</string>
+    <string name="presentation_batch_b_import_progress">%1$d/\%2$d曲をインポート中</string>
+    <string name="presentation_batch_b_resolving">オンラインメタデータを取得中…</string>
+    <string name="presentation_batch_b_download_playlist">プレイリストをダウンロード</string>
+    <string name="presentation_batch_b_delete_playlist_confirm_title">プレイリストを削除しますか？</string>
+    <string name="presentation_batch_b_delete_playlist_confirm_body">このプレイリストを削除しますか？</string>
+    <string name="presentation_batch_b_rename_playlist_dialog_title">プレイリスト名を変更</string>
+    <string name="presentation_batch_b_new_name">新しい名前</string>
+
+    <!-- DailyMixScreen -->
+    <string name="presentation_batch_b_daily_mix_title">Daily Mix</string>
+
+    <!-- QuickFillScreen -->
+    <string name="presentation_batch_b_quick_fill_select_songs">曲を選択</string>
+    <string name="presentation_batch_b_quick_fill_choose_genre">ジャンルを選択</string>
+    <string name="presentation_batch_b_search_songs_label">曲を検索</string>
+    <string name="presentation_batch_b_select_all">すべて選択</string>
+    <string name="presentation_batch_b_clear">クリア</string>
+    <string name="presentation_batch_b_genre_label_format">ジャンル: %1$s</string>
+    <string name="presentation_batch_b_select_a_genre">ジャンルを選択</string>
+    <string name="presentation_batch_b_quick_fill">クイック設定</string>
+    <string name="presentation_batch_b_add_custom_genre">カスタムを追加</string>
+    <string name="presentation_batch_b_new_genre">新しいジャンル</string>
+    <string name="presentation_batch_b_add_custom_genre_title">カスタムジャンルを追加</string>
+    <string name="presentation_batch_b_genre_name_label">ジャンル名</string>
+    <string name="presentation_batch_b_select_icon">アイコンを選択</string>
+
+    <!-- RecentlyPlayedScreen -->
+    <string name="presentation_batch_b_recently_played_title">最近再生した曲</string>
+    <string name="presentation_batch_b_play_latest">最新の曲を再生</string>
+    <string name="presentation_batch_b_recent_empty_title">%1$sの再生履歴はありません</string>
+    <string name="presentation_batch_b_recent_empty_subtitle">期間を変更するか、曲を再生すると履歴が表示されます</string>
+    <string name="presentation_batch_b_queue_recently_played">最近再生した曲</string>
+    <string name="presentation_batch_b_date_today">今日</string>
+    <string name="presentation_batch_b_date_yesterday">昨日</string>
+
+    <!-- NavBarCornerRadiusScreen -->
+    <string name="presentation_batch_b_navbar_adjust_title">角丸の調整</string>
+    <string name="presentation_batch_b_navbar_adjust_subtitle">ナビゲーションバーの角の丸みを端末の画面に合わせると、一体感のある見た目になります</string>
+    <string name="presentation_batch_b_corner_radius_label">角の丸み</string>
+    <string name="presentation_batch_b_corner_dp_format">%1$ddp</string>
+
+    <!-- GenreDetailScreen -->
+    <string name="presentation_batch_b_genre_shuffle_label">%1$sをシャッフル</string>
+
+    <plurals name="presentation_batch_b_songs_dot_duration">
+        <item quantity="other">%1$d曲・\%2$s</item>
+    </plurals>
+</resources>
