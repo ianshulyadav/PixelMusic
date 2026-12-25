@@ -46,7 +46,7 @@
     <string name="presentation_batch_b_import_m3u">M3Uをインポート</string>
     <string name="presentation_batch_b_import_csv">CSVをインポート</string>
     <string name="presentation_batch_b_importing">プレイリストをインポート中</string>
-    <string name="presentation_batch_b_import_progress">%1$d/\%2$d曲をインポート中</string>
+    <string name="presentation_batch_b_import_progress">%1$d/%2$d曲をインポート中</string>
     <string name="presentation_batch_b_resolving">オンラインメタデータを取得中…</string>
     <string name="presentation_batch_b_download_playlist">プレイリストをダウンロード</string>
     <string name="presentation_batch_b_delete_playlist_confirm_title">プレイリストを削除しますか？</string>
