@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- QueueBottomSheet -->
+    <string name="presentation_batch_e_queue_empty">キューは空です</string>
+    <string name="presentation_batch_e_cd_queue_actions">キューの操作</string>
+    <string name="presentation_batch_e_action_clear_queue">キューをクリア</string>
+    <string name="presentation_batch_e_action_save_as_playlist">プレイリストとして保存</string>
+    <string name="presentation_batch_e_action_locate_current_song">再生中の曲を表示</string>
+    <string name="presentation_batch_e_queue_named_suffix">%1$sのキュー</string>
+    <string name="presentation_batch_e_queue_current">現在のキュー</string>
+    <string name="presentation_batch_e_removed">削除しました</string>
+    <string name="presentation_batch_e_clear_queue_dialog_title">キューをクリア</string>
+    <string name="presentation_batch_e_clear_queue_dialog_message">再生中の曲を除き、キューの曲をすべてクリアしますか？</string>
+    <string name="presentation_batch_e_next_up">次に再生</string>
+    <string name="autoplay">自動再生</string>
+    <string name="presentation_batch_e_queue_subtitle_empty">現在キューは空です</string>
+    <string name="presentation_batch_e_queue_source_fallback">キュー</string>
+    <string name="presentation_batch_e_cd_toggle_shuffle">シャッフルを切り替え</string>
+    <string name="presentation_batch_e_cd_toggle_repeat">リピートを切り替え</string>
+    <string name="presentation_batch_e_cd_sleep_timer">スリープタイマー</string>
+    <string name="presentation_batch_e_save_as_playlist_sheet_title">プレイリストとして保存</string>
+    <string name="presentation_batch_e_deselect_all">選択をすべて解除</string>
+    <string name="presentation_batch_e_playlist_name_label">プレイリスト名</string>
+    <string name="presentation_batch_e_search_songs_to_include_placeholder">追加する曲を検索…</string>
+    <string name="presentation_batch_e_save_as_format">保存名: %1$s</string>
+    <string name="presentation_batch_e_enter_playlist_name">プレイリスト名を入力</string>
+    <string name="presentation_batch_e_no_songs_match_query">「%1$s」に一致する曲はありません</string>
+    <string name="presentation_batch_e_cd_dismiss_song">曲をキューから削除</string>
+    <string name="presentation_batch_e_cd_remove_from_playlist">プレイリストから削除</string>
+    <string name="presentation_batch_e_more_options_for_song">%1$sのその他のオプション</string>
+
+    <plurals name="presentation_batch_e_queue_tracks_lined_up">
+        <item quantity="other">%d曲が待機中</item>
+    </plurals>
+    <plurals name="presentation_batch_e_n_songs_selected">
+        <item quantity="other">%d曲を選択中</item>
+    </plurals>
+
+    <!-- PlaylistContainer -->
+    <string name="presentation_batch_e_no_playlist_created">プレイリストがありません</string>
+    <string name="presentation_batch_e_new_playlist_hint">「新しいプレイリスト」をタップして作成しましょう</string>
+
+    <!-- PlaylistCreationDialogs: create flow -->
+    <string name="presentation_batch_e_create_playlist_title">プレイリストを作成</string>
+    <string name="presentation_batch_e_create_playlist_subtitle">作成方法を選択してください</string>
+    <string name="presentation_batch_e_creation_mode_manual">手動</string>
+    <string name="presentation_batch_e_creation_mode_manual_subtitle">アートワークやアイコン、形をデザインして曲を自分で選択</string>
+    <string name="presentation_batch_e_creation_mode_ai">AIで作成</string>
+    <string name="presentation_batch_e_creation_mode_ai_subtitle_enabled">詳細な条件を指定してAIがプレイリストを作成</string>
+    <string name="presentation_batch_e_creation_mode_ai_subtitle_disabled">設定でGemini APIキーの設定が必要です</string>
+    <string name="presentation_batch_e_setup_api_key">APIキーを設定</string>
+
+    <!-- AI playlist lab -->
+    <string name="presentation_batch_e_ai_playlist_lab_title">AIプレイリストラボ</string>
+    <string name="presentation_batch_e_ai_reset">リセット</string>
+    <string name="presentation_batch_e_ai_generating">作成中…</string>
+    <string name="presentation_batch_e_ai_generate">作成</string>
+    <string name="presentation_batch_e_ai_section_intent">テーマ</string>
+    <string name="presentation_batch_e_ai_playlist_name_optional">プレイリスト名（任意）</string>
+    <string name="presentation_batch_e_ai_feel_label">どんな雰囲気のプレイリストにしますか？</string>
+    <string name="presentation_batch_e_ai_feel_placeholder">例: 夕暮れのドライブに合う温かいシンセサウンド</string>
+    <string name="presentation_batch_e_ai_section_direction">方向性</string>
+    <string name="presentation_batch_e_ai_mood_label">ムード</string>
+    <string name="presentation_batch_e_ai_activity_label">シーン</string>
+    <string name="presentation_batch_e_ai_era_label">年代</string>
+    <string name="presentation_batch_e_ai_section_curation">選曲エンジン</string>
+    <string name="presentation_batch_e_ai_energy_label">エネルギー</string>
+    <string name="presentation_batch_e_ai_energy_description">曲の勢いやテンポを調整します。1＝穏やか・スロー、5＝ハイテンション・アップテンポ。</string>
+    <string name="presentation_batch_e_ai_discovery_label">新規発見度</string>
+    <string name="presentation_batch_e_ai_discovery_description">馴染みのある曲の割合を調整します。1＝よく聴くお気に入り、5＝普段あまり聴かない隠れた名曲。</string>
+    <string name="presentation_batch_e_ai_min_songs">最小曲数</string>
+    <string name="presentation_batch_e_ai_max_songs">最大曲数</string>
+    <string name="presentation_batch_e_ai_section_filters">フィルター</string>
+    <string name="presentation_batch_e_ai_prioritize_genres">優先するジャンル（任意）</string>
+    <string name="presentation_batch_e_ai_prioritize_genres_placeholder">例: シンセウェーブ、インディーポップ</string>
+    <string name="presentation_batch_e_ai_avoid_genres">除外するジャンル（任意）</string>
+    <string name="presentation_batch_e_ai_avoid_genres_placeholder">例: メタル、ハードトラップ</string>
+    <string name="presentation_batch_e_ai_preferred_language">優先する言語（任意）</string>
+    <string name="presentation_batch_e_ai_preferred_language_placeholder">例: 日本語、英語、インストゥルメンタル</string>
+    <string name="presentation_batch_e_ai_prioritize_favorites">お気に入りを優先</string>
+    <string name="presentation_batch_e_ai_avoid_explicit">露骨な表現を含む歌詞を避ける</string>
+    <string name="presentation_batch_e_ai_section_prompt_preview">プロンプトプレビュー</string>
+    <string name="presentation_batch_e_ai_prompt_preview_empty">条件を追加すると、ここに最終的なプロンプトが表示されます</string>
+    <string name="presentation_batch_e_ai_hero_title">細部までこだわった選曲</string>
+    <string name="presentation_batch_e_ai_hero_subtitle">ムードやシーン、条件、深さを自在に設定</string>
+    <string name="presentation_batch_e_ai_hero_library_note">AIはローカルライブラリの曲のみを使用します</string>
+    <string name="presentation_batch_e_ai_error_add_instruction">AIへの指示を1つ以上追加してください</string>
+    <string name="presentation_batch_e_ai_error_song_range">有効な曲数範囲を設定してください</string>
+    <string name="presentation_batch_e_ai_level_out_of_five">%1$d/5</string>
+    <string name="presentation_batch_e_ai_custom_chip">カスタム…</string>
+    <string name="presentation_batch_e_ai_enter_custom_title">カスタム値を入力</string>
+    <string name="presentation_batch_e_ai_enter_custom_label">カスタム値を入力してください</string>
+
+    <!-- AI prompt assembly (sent to model; localized for consistency with UI) -->
+    <string name="presentation_batch_e_ai_era_any">すべての年代</string>
+    <string name="presentation_batch_e_ai_prompt_core_request">主なリクエスト: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_mood">ムード: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_activity">シーン: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_era">年代: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_prioritize_genres">優先するジャンル: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_avoid_genres">除外するジャンル: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_preferred_language">優先する言語: %1$s。</string>
+    <string name="presentation_batch_e_ai_prompt_energy">エネルギーレベル: %1$d/5。</string>
+    <string name="presentation_batch_e_ai_prompt_discovery">新規発見度: %1$d/5（1＝定番、5＝隠れた名曲）。</string>
+    <string name="presentation_batch_e_ai_prompt_prioritize_favorites">可能であればお気に入りに近い曲を優先する。</string>
+    <string name="presentation_batch_e_ai_prompt_avoid_explicit">代替候補がある場合は、露骨な表現を含む歌詞の曲を避ける。</string>
+    <string name="presentation_batch_e_ai_prompt_smooth_transitions">曲のつながりを滑らかにし、同じアーティストが連続しないようにする。</string>
+
+    <string-array name="presentation_batch_e_ai_mood_options">
+        <item>チル</item>
+        <item>エネルギッシュ</item>
+        <item>ハッピー</item>
+        <item>ダーク</item>
+        <item>ロマンチック</item>
+        <item>メランコリック</item>
+    </string-array>
+    <string-array name="presentation_batch_e_ai_activity_options">
+        <item>ワークアウト</item>
+        <item>集中</item>
+        <item>ドライブ</item>
+        <item>パーティー</item>
+        <item>勉強</item>
+        <item>深夜</item>
+    </string-array>
+    <string-array name="presentation_batch_e_ai_era_options">
+        <item>@string/presentation_batch_e_ai_era_any</item>
+        <item>70年代</item>
+        <item>80年代</item>
+        <item>90年代</item>
+        <item>2000年代</item>
+        <item>2010年代</item>
+        <item>2020年代</item>
+    </string-array>
+
+    <!-- ReorderPresetsSheet -->
+    <string name="presentation_batch_e_reset_presets_title">プリセットをリセット</string>
+    <string name="presentation_batch_e_reset_presets_message">プリセットの順序と表示設定をデフォルトに戻します。続行しますか？</string>
+    <string name="presentation_batch_e_manage_presets_title">プリセットを管理</string>
+    <string name="presentation_batch_e_presets_drag_hint">ドラッグして並び替え・目のアイコンで表示を切り替え</string>
+    <string name="presentation_batch_e_cd_reset_presets_default">デフォルトに戻す</string>
+    <string name="presentation_batch_e_cd_visible">表示</string>
+    <string name="presentation_batch_e_cd_hidden">非表示</string>
+
+    <!-- DailyMixMenu -->
+    <string name="presentation_batch_e_daily_mix_how_title">Daily Mixの仕組み</string>
+    <string name="presentation_batch_e_daily_mix_how_body">Daily Mixは、お気に入りやよく再生する曲をもとに作成されます。好みのアーティストやジャンルの曲も加わり、新しい音楽との出会いを楽しめます。</string>
+    <string name="presentation_batch_e_daily_mix_prompt_label">今日聴きたい気分をAIに伝える</string>
+    <string name="presentation_batch_e_daily_mix_cost_hint">コストを抑えるため、一部の曲データのみを使用します</string>
+    <string name="presentation_batch_e_daily_mix_updating">更新中…</string>
+    <string name="presentation_batch_e_daily_mix_update">Daily Mixを更新</string>
+</resources>
