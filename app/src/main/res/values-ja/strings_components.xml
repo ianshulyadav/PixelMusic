@@ -142,7 +142,7 @@
     <string name="create_playlist_name_label">プレイリスト名</string>
     <string name="create_playlist_name_placeholder">マイプレイリスト</string>
     <string name="action_create">作成</string>
-    <string name="playlist_picker_add_songs_title">%1$d曲を追加先を選択…</string>
+    <string name="playlist_picker_add_songs_title">%1$d曲の追加先を選択…</string>
     <string name="playlist_picker_select_playlists">プレイリストを選択</string>
     <string name="search_playlists_hint">プレイリストを検索…</string>
 
