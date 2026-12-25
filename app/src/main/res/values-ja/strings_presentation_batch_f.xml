@@ -77,7 +77,7 @@
     <string name="presentation_batch_f_smart_rule_recently_played_subtitle">直近に聴いた曲</string>
     <string name="presentation_batch_f_smart_rule_forgotten_favorites_title">懐かしいお気に入り</string>
     <string name="presentation_batch_f_smart_rule_forgotten_favorites_subtitle">しばらく聴いていないお気に入りの曲</string>
-    <string name="presentation_batch_f_smart_rule_new_gems_title">新しい掘り出し物</string>
+    <string name="presentation_batch_f_smart_rule_new_gems_title">最近見つけた名曲</string>
     <string name="presentation_batch_f_smart_rule_new_gems_subtitle">最近追加した再生回数の少ない曲</string>
 
     <!-- Palette style -->
