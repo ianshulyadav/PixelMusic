@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Pixel Music</string>
     <string name="app_name_change_title">アプリ名の変更</string>
-    <string name="app_name_change_message">商標に関する問題により、アプリ名をPixelMusicからPixelMusicに変更しました。引き続き音楽をお楽しみください。</string>
+    <string name="app_name_change_message">商標に関する問題により、アプリ名をPixelMusicからPixel Musicに変更しました。引き続き音楽をお楽しみください。</string>
     <string name="do_not_show_again">今後は表示しない</string>
     <string name="dismiss">閉じる</string>
     <string name="all_files_access_title">特別な権限が必要です</string>
