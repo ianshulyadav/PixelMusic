@@ -16,7 +16,7 @@
 // Put a comma between entries. Only add people who agreed to be listed.
 
 {
-  "supporters": [ { "name": "Harsimran Singh", "amount": 13, "currency": "USD", "message": "Thank You! For supporting project" },
+  "supporters": [ { "name": "Harsimran Singh", "amount": 21, "currency": "USD", "message": "Thank You! For supporting project" },
     { "name": "VK Pavan", "amount": 50, "currency": "INR", "message": "" },
      { "name": "Anis Mondal", "amount": 200, "currency": "INR", "message": "" },
      { "name": "VCj289", "amount": 500, "currency": "INR", "message": "" },
